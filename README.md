@@ -21,5 +21,7 @@ chmod +x manage.sh
 
 Options 6 to 8 need Linux and sudo rights, because they change the accounts on the system. Try them on a virtual machine or a test computer.
 
+**Lab record:** [Ex07_Shell_Script_File_User_Management.pdf](Ex07_Shell_Script_File_User_Management.pdf)
+
 ---
 25ITC11 Web Frameworks lab, Experiment 7
